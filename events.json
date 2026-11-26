@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-11-26.1",
+  "publishedAt": "2026-11-26T10:50:00+01:00",
+  "validFrom": "2026-11-19",
+  "validUntil": "2027-01-03",
+  "events": [
+    {"title":"Totensonntag · stiller Gedenktag","start":"2026-11-22","end":"2026-11-22","place":"Schleswig-Holstein, Niedersachsen und Mecklenburg-Vorpommern","source":"https://kirchenjahr-evangelisch.de/totensonntag/","note":"Kein Weihnachtsmarkt-Tipp. Für öffentliche Veranstaltungen gelten regionale Einschränkungen; einzelne veröffentlichte Termine vor Besuch direkt beim Veranstalter prüfen.","special":true},
+    {"title":"Adventsmarkt Westergellersen","start":"2026-11-21","end":"2026-11-21","place":"Westergellersen · Lehmschüün","source":"https://www.lueneburg.info/event/adventsmarkt"},
+    {"title":"TO HUUS Weihnachtsmarkt","start":"2026-11-21","end":"2026-12-30","place":"Lüneburg · Schröderstraße 5 a/b","source":"https://www.lueneburg.info/event/to-huus-weihnachtsmarkt","note":"22.11.: Totensonntag; Öffnung am Besuchstag bestätigen."},
+    {"title":"Hof-Weihnacht · Ein Lob an das Handgemachte","start":"2026-11-28","end":"2026-11-29","place":"Hof an den Teichen · Heiligenthaler Straße 1, Lüneburg-Rettmer","source":"https://www.lueneburg.info/event/hof-weihnacht-ein-lob-an-das-handgemachte"},
+    {"title":"Hof-Weihnacht · Ein Lob an das Handgemachte","start":"2026-12-05","end":"2026-12-06","place":"Hof an den Teichen · Heiligenthaler Straße 1, Lüneburg-Rettmer","source":"https://www.lueneburg.info/event/hof-weihnacht-ein-lob-an-das-handgemachte"},
+    {"title":"Hof-Weihnacht · Ein Lob an das Handgemachte","start":"2026-12-12","end":"2026-12-13","place":"Hof an den Teichen · Heiligenthaler Straße 1, Lüneburg-Rettmer","source":"https://www.lueneburg.info/event/hof-weihnacht-ein-lob-an-das-handgemachte"},
+    {"title":"Weihnachtsmarkt Neumünster","start":"2026-11-19","end":"2026-12-23","place":"Neumünster · Großflecken","source":"https://www.neumuenster.de/buergerservice/maerkte-in-neumuenster/","note":"22.11.: Öffnung am Totensonntag nicht bestätigt."},
+    {"title":"Rostocker Weihnachtsmarkt","start":"2026-11-23","end":"2026-12-22","place":"Rostock · Innenstadt","source":"https://www.rostock.de/erleben/veranstaltungen/highlights/rostocker-weihnachtsmarkt"},
+    {"title":"Weihnachtsstadt Lüneburg","start":"2026-11-19","end":"2026-12-30","place":"Lüneburg · Innenstadt und Höfe","source":"https://www.lueneburg.info/veranstaltungen/veranstaltungshighlights","note":"Sammelzeitraum; Öffnungstage der einzelnen Märkte unterscheiden sich."},
+    {"title":"Lübecker Weihnachtsmarkt","start":"2026-11-23","end":"2026-12-30","place":"Lübeck · Altstadt","source":"https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte"},
+    {"title":"Hafenglühen","start":"2026-11-23","end":"2026-12-29","place":"Lübeck · Drehbrückenplatz","source":"https://www.luebeck-tourismus.de/event/hafengluehen-2"},
+    {"title":"Wichtelwunderland","start":"2026-11-23","end":"2026-12-29","place":"Lübeck · St. Jakobi Kirchhof","source":"https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte/wichtelwunderland"},
+    {"title":"Kunsthandwerker-Weihnachtsmarkt","start":"2026-11-26","end":"2026-11-28","place":"Rostock · Nikolaikirche","source":"https://www.rostock.de/event/kunsthandwerker-weihnachtsmarkt-nikolaikirche-rostock-62406"},
+    {"title":"Möllner Weihnachtsmarkt","start":"2026-11-27","end":"2026-11-29","place":"Mölln · Marktplatz","source":"https://www.moelln-tourismus.de/events-moelln/weihnachtsmarkt-moelln/uebersicht"},
+    {"title":"Möllner Weihnachtsmarkt","start":"2026-12-04","end":"2026-12-06","place":"Mölln · Marktplatz","source":"https://www.moelln-tourismus.de/events-moelln/weihnachtsmarkt-moelln/uebersicht"},
+    {"title":"Möllner Weihnachtsmarkt","start":"2026-12-11","end":"2026-12-13","place":"Mölln · Marktplatz","source":"https://www.moelln-tourismus.de/events-moelln/weihnachtsmarkt-moelln/uebersicht"},
+    {"title":"Möllner Weihnachtsmarkt","start":"2026-12-18","end":"2026-12-20","place":"Mölln · Marktplatz","source":"https://www.moelln-tourismus.de/events-moelln/weihnachtsmarkt-moelln/uebersicht"},
+    {"title":"Rockin’ Roncalli Weihnachtscircus","start":"2026-12-10","end":"2027-01-03","place":"Lübeck","source":"https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte"},
+    {"title":"Warnemünder Turmleuchten","start":"2027-01-01","end":"2027-01-01","place":"Warnemünde · Promenade","source":"https://www.rostock.de/erleben/veranstaltungen/highlights/rostocker-weihnachtsmarkt"}
+  ]
+}
